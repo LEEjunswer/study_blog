@@ -1,0 +1,34 @@
+.move_button{
+    min-width: 120px;
+    min-height: 30px;
+    color:  white;
+    font-size: 15px;
+    border: none;
+    border-radius: 5px;
+}
+.button_create{
+    background-color:  #298900;
+}
+
+.button_delete{
+    position: absolute;
+    right: 400px;
+    background-color: #DE3730;
+}
+
+.button_cancel{
+    background-color: #DE3730;
+}
+.button_edit{
+    background-color: blue;
+}
+.button_created{
+    background-color: deepskyblue;
+}
+
+.button_none{
+    display: none;
+}
+.button_delete{
+    background-color: red;
+}

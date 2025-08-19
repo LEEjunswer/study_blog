@@ -1,0 +1,28 @@
+.Header{
+    display: flex;
+    justify-content: space-between;
+    background-color: black;
+    width: 100%;
+    color: white;
+    padding: 20px;
+    font-weight: 600;
+    font-size: 20px;
+    box-sizing: border-box;
+}
+
+.search_from > input{
+    min-width: 400px;
+    min-height: 30px;
+    margin-right: 10px;
+}
+.search_button{
+    border: none;
+    align-items: center;
+    padding: 7px;
+    width: 60px;
+    background-color: white;
+}
+.search_option{
+    height: 35px;
+    margin-right: 5px;
+}

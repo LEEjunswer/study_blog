@@ -1,0 +1,40 @@
+.BlogList{
+    margin-top: 10px;
+    text-align: left;
+    padding-left: 20px;
+    padding-right: 20px;
+}
+.list-wrapper{
+    margin-bottom: 5px;
+    border-bottom: 1px solid grey;
+}
+.section_header{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.content_section{
+    margin-top: -20px;
+    margin-left: 5px;
+}
+.like_section{
+    display:  flex;
+    width: 90%;
+    gap: 40px;
+    margin-bottom: 5px;
+    margin-left: 1200px;
+}
+.edit_button{
+    border: none;
+    background-color: white;
+    color: deepskyblue;
+    cursor: pointer;
+}
+.like{
+    color: red;
+    cursor: pointer;
+}
+.dislike{
+    color: blue;
+    cursor: pointer;
+}

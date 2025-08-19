@@ -1,0 +1,50 @@
+.BlogForm {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-height: 400px;
+    min-width: 600px;
+    margin-top: 40px;
+}
+.writer_section{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.writer_section > input{
+    width: 200px;
+    height: 30px;
+}
+
+.title_section{
+    align-items: center;
+    display: flex;
+}
+.title_section >h2{
+    margin-right: 15px;
+}
+.title_section > input{
+    width: 200px;
+    height: 30px;
+}
+.content_section{
+    min-width: 600px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+.content_section > textarea{
+    border: none;
+    resize: none;
+    min-width:  100%;
+    min-height: 300px;
+    box-sizing: border-box;
+    background-color: rgb(236,236,236);
+    align-items: flex-start;
+}
+.button_section {
+    margin-top:  10px;
+    min-width: 300px;
+    display: flex;
+    justify-content: space-between;
+}
